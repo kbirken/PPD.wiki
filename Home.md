@@ -14,4 +14,5 @@ IETS3 Open-Source comes with a framework for building domain-specific test suite
 This test framework can be used for all extensions of KernelF expressions.
 
 This training unit branch shows how to use the test framework to build tests
-for PPD `Product` nodes.
+for PPD `Product` nodes. The test suite `TestProducts` ([node URL](http://127.0.0.1:63320/node?ref=r%3Ab7ba6e38-7e65-4679-8099-e407d8bcbc28%28test.org.itemis.phydev.test%40tests%29%2F7859688920400458630))
+provides examples of domain-specific tests for the `Product` concept.

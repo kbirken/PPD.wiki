@@ -1,0 +1,17 @@
+Physical Product Developer - A Platform for MPS Trainings
+
+This repository is not only a nice example of integrating a simulation backend in an MPS tool.
+It is also useful as a platform for trainings of JetBrains MPS and the open-source platforms
+itemis is providing. The repository incorporates a plethora of features from MPS and these
+open-source platforms. Additionally, there are a couple of branches in the folder `training_unit`.
+Each of these branches is demonstrating one specific framework or platform feature.
+
+# Training Units
+
+## product_as_test_item
+
+IETS3 Open-Source comes with a framework for building domain-specific test suites. 
+This test framework can be used for all extensions of KernelF expressions.
+
+This training unit branch shows how to use the test framework to build tests
+for PPD `Product` nodes.

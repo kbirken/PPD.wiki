@@ -22,3 +22,10 @@ provides examples of domain-specific tests for the `Product` concept.
 This training unit branch shows how to use the Shadow Models incremental transformation engine.
 
 Remember: The shadow models engine has to be activated by "Tools > Shadow Models > Activate Shadow Repository".
+
+## iets3_variability
+
+This training unit demonstrates how to apply the IETS3 Variability framework. 
+
+Note: As IETS3 Variability is part of the non-open-source IETS3.core package, the branch can only be built
+by users with proper credentials on the itemis Nexus artifact server.

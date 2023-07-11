@@ -29,3 +29,7 @@ This training unit demonstrates how to apply the IETS3 Variability framework.
 
 Note: As IETS3 Variability is part of the non-open-source IETS3.core package, the branch can only be built
 by users with proper credentials on the itemis Nexus artifact server.
+
+## advanced_tables
+
+This branch demonstrates how to use slisson.tables to build some nice looking tables.
